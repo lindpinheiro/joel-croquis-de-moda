@@ -79,7 +79,7 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
     {
       "@type": "Question",
       "name": "Como recebo o pack depois de comprar?",
-      "acceptedAnswer": { "@type": "Answer", "text": "O arquivo é enviado automaticamente por e-mail assim que o pagamento é aprovado, direto pela plataforma de checkout." }
+      "acceptedAnswer": { "@type": "Answer", "text": "O arquivo é enviado automaticamente por e-mail assim que o pagamento é aprovado, direto pela Hotmart." }
     },
     {
       "@type": "Question",
@@ -99,7 +99,12 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
     {
       "@type": "Question",
       "name": "Quais formas de pagamento são aceitas?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Pix, cartão de crédito e boleto, conforme a plataforma de checkout escolhida." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Pix, cartão de crédito e boleto, direto na Hotmart." }
+    },
+    {
+      "@type": "Question",
+      "name": "E se eu não gostar?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Você tem 7 dias corridos a partir da compra para pedir o reembolso integral, sem precisar justificar." }
     },
     {
       "@type": "Question",
@@ -1427,7 +1432,7 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
     <div class="strands-container" id="strands" aria-hidden="true"></div>
     <div class="wrap">
       <h2 style="text-align:center;">Garanta o seu</h2>
-      <p class="section-lead" id="preco-lead" style="margin-left:auto;margin-right:auto;text-align:center;">Lançamento em breve — entre na lista e seja avisado assim que abrir.</p>
+      <p class="section-lead" id="preco-lead" style="margin-left:auto;margin-right:auto;text-align:center;">Você recebe os arquivos por e-mail assim que o pagamento é confirmado.</p>
       <div class="border-glow-card price-glow reveal" data-border-glow>
         <span class="edge-light" aria-hidden="true"></span>
         <div class="border-glow-inner">
@@ -1435,16 +1440,10 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
         <div class="border-gradient-bottom" style="animation-duration:6s;" aria-hidden="true"></div>
         <div class="border-gradient-top" style="animation-duration:6s;" aria-hidden="true"></div>
         <div class="pricing">
-        <span class="soon-badge">Pagamento único</span>
-        <p class="price-old">preço de lançamento até 30/09 · de <s>R$ 139,00</s> por</p>
+        <span class="soon-badge">Pagamento único · acesso imediato</span>
         <p class="price-prefix">à vista</p>
                   <div class="price">R$ 97,50</div>
                   <p class="price-terms">ou até <strong>6x de R$ 18,29</strong> no cartão</p>
-        <!--
-          Preço de lançamento vale até 30/09/2026. Depois disso, ou o preço sobe
-          para R$ 139 aqui e na oferta da Hotmart, ou esta linha sai: preço
-          riscado com prazo vencido é pior que preço riscado sem prazo.
-        -->
         <p class="price-math">27 modelos e 75+ arquivos — sai a <strong>R$ 3,61</strong> por modelo</p>
                   <p class="price-anchor">Um croqui sob encomenda é cobrado a partir de <strong>R$ 150</strong>. O pack se paga no <strong>primeiro croqui ou peça que você vender</strong>.</p>
         <ul>
@@ -1455,41 +1454,7 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
           <li>Entrega automática por e-mail</li>
           <li>Suporte via WhatsApp</li>
         </ul>
-        <a class="btn" id="checkout-btn"
-           href="https://wa.me/558591785628?text=Quero%20entrar%20na%20lista%20de%20espera%20do%20Croqui%20de%20Moda%20PRO!"
-           target="_blank" rel="noopener">
-          Entrar na lista de espera
-        </a>
-        <script>
-        /* =======================================================================
-           ABRIR AS VENDAS — é só trocar a linha do CHECKOUT_URL aqui embaixo.
-
-           Cole entre as aspas o link de checkout do Hotmart (algo como
-           "https://pay.hotmart.com/XXXXXXXX") e salve. O botão vira "Comprar
-           agora", a chamada da seção e o selo mudam junto, e o link da lista de
-           espera some. Enquanto a linha estiver vazia, a página segue captando
-           lista de espera pelo WhatsApp — que é o certo, porque botão de compra
-           que não compra só queima o visitante.
-           ======================================================================= */
-        (function () {
-          var CHECKOUT_URL = "https://pay.hotmart.com/R107739291U";
-
-          if (!CHECKOUT_URL) return;
-
-          var btn = document.getElementById("checkout-btn");
-          if (btn) {
-            btn.href = CHECKOUT_URL;
-            btn.removeAttribute("target");
-            btn.textContent = "Comprar agora · acesso imediato";
-          }
-          var lead = document.getElementById("preco-lead");
-          if (lead) {
-            lead.textContent = "Você recebe os arquivos por e-mail assim que o pagamento é confirmado.";
-          }
-          var badge = document.querySelector(".soon-badge");
-          if (badge) { badge.textContent = "Pagamento único · acesso imediato"; }
-        })();
-        </script>
+        <a class="btn" id="checkout-btn" href="https://pay.hotmart.com/R107739291U">Comprar agora · acesso imediato</a>
         </div>
       </div>
         </div>
@@ -1503,7 +1468,7 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
       <h2>Dúvidas frequentes</h2>
       <details class="reveal">
         <summary>Como recebo o pack depois de comprar?</summary>
-        <p>O arquivo é enviado automaticamente por e-mail assim que o pagamento é aprovado, direto pela plataforma de checkout.</p>
+        <p>O arquivo é enviado automaticamente por e-mail assim que o pagamento é aprovado, direto pela Hotmart.</p>
       </details>
       <details class="reveal">
         <summary>Em quais programas eu uso os croquis?</summary>
@@ -1519,7 +1484,11 @@ src="https://www.facebook.com/tr?id=4493762200768979&ev=PageView&noscript=1"
       </details>
       <details class="reveal">
         <summary>Quais formas de pagamento são aceitas?</summary>
-        <p>Pix, cartão de crédito e boleto, conforme a plataforma de checkout escolhida.</p>
+        <p>Pix, cartão de crédito e boleto, direto na Hotmart.</p>
+      </details>
+      <details class="reveal">
+        <summary>E se eu não gostar?</summary>
+        <p>Você tem 7 dias corridos a partir da compra para pedir o reembolso integral, sem precisar justificar.</p>
       </details>
       <details class="reveal">
         <summary>Por que não gero direto numa IA ou pego uma imagem no Pinterest?</summary>
